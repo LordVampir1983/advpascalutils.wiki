@@ -46,7 +46,7 @@
 
 ### About
 
-[TActionManager](https://github.com/isemenkov/advpascalutils/blob/master/source/advutils.action.pas) is advanced version of [TEventManager](https://github.com/isemenkov/advpascalutils/wiki/TEventManager) mechanism for subscribe and fire events. 
+[TActionManager](https://github.com/LordVampir1983/advpascalutils/blob/master/source/advutils.action.pas) is advanced version of [TEventManager](https://github.com/LordVampir1983/advpascalutils/wiki/TEventManager) mechanism for subscribe and fire events. 
 
 ```pascal
 uses
@@ -334,7 +334,7 @@ type
 
 ### TAction
 
-Action presents by class that encapsulates [run](#trunstrategy) and [freeze](#tfreezestrategy) strategies and can do job. [TAction](https://github.com/isemenkov/advpascalutils/blob/master/source/advutils.action.pas) is a base abstract class for all custom actions.
+Action presents by class that encapsulates [run](#trunstrategy) and [freeze](#tfreezestrategy) strategies and can do job. [TAction](https://github.com/LordVampir1983/advpascalutils/blob/master/source/advutils.action.pas) is a base abstract class for all custom actions.
 
 #### Create
 
@@ -479,7 +479,7 @@ Run action can by call run method. Function return True if action was runs.
 function Run (ActionID : TActionID; AData : TAnyValue = nil) : Boolean;
 ```
 
-AData is a [TAny](https://github.com/isemenkov/pascalutils/wiki/TAny) value which sent to action run method.
+AData is a [TAny](https://github.com/LordVampir1983/pascalutils/wiki/TAny) value which sent to action run method.
 
 ###### Example
 
@@ -518,7 +518,7 @@ Run method has overloaded form which can register action before runs.
 function Run (Action : TAction; AData : TAnyValue = nil) : Boolean;
 ```
 
-AData is a [TAny](https://github.com/isemenkov/pascalutils/wiki/TAny) value which sent to action run method.
+AData is a [TAny](https://github.com/LordVampir1983/pascalutils/wiki/TAny) value which sent to action run method.
 
 ###### Example
 
@@ -682,7 +682,7 @@ procedure Subscribe (ActionID : TActionID; AState : TActionState;
 
 AState is action [state](#tactionstate) to which needs run callback. Use ACTION_ANY to subscribe to all action state changes.
 
-AdditionalValue is [TAny](https://github.com/isemenkov/pascalutils/wiki/TAny) value which sent into subscribe callback function on run.
+AdditionalValue is [TAny](https://github.com/LordVampir1983/pascalutils/wiki/TAny) value which sent into subscribe callback function on run.
 
 Multiple callbacks can be subscribed to each action.
 
