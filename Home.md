@@ -8,8 +8,8 @@ AdvPascalUtils is a library of some useful patterns and complex data structures 
   * [Installation](#installation)
   * [Usage](#usage)
   * [Data structures](#data-structures)
-    * [TActionManager](https://github.com/isemenkov/advpascalutils/wiki/TActionManager)
-    * [TEventManager](https://github.com/isemenkov/advpascalutils/wiki/TEventManager)
+    * [TActionManager](https://github.com/LordVampir1983/advpascalutils/wiki/TActionManager)
+    * [TEventManager](https://github.com/LordVampir1983/advpascalutils/wiki/TEventManager)
 
 ### Requirements
 
@@ -34,6 +34,6 @@ Get the sources and add the *source* directory to the project search path. For F
 
 ### Usage
 
-Clone the repository `git clone https://github.com/isemenkov/advpascalutils`.
+Clone the repository `git clone https://github.com/LordVampir1983/advpascalutils`.
 
 Add the unit you want to use to the `uses` clause.
