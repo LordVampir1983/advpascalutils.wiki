@@ -9,7 +9,7 @@
 
 ### About
 
-[TEventManager](https://github.com/isemenkov/advpascalutils/blob/master/source/advutils.event.pas) is a implementation of observer pattern. You can subscribe for events and by using event manager later fire different types of events.
+[TEventManager](https://github.com/LordVampir1983/advpascalutils/blob/master/source/advutils.event.pas) is a implementation of observer pattern. You can subscribe for events and by using event manager later fire different types of events.
 
 ```pascal
 uses
@@ -44,7 +44,7 @@ type
   end;
 ```
 
-As callback parameter in function will assigned [TAny](https://github.com/isemenkov/pascalutils/wiki/TAny) value.
+As callback parameter in function will assigned [TAny](https://github.com/LordVampir1983/pascalutils/wiki/TAny) value.
 
 
 
